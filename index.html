@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-    <title>Đo lường & Cải thiện Attention Span (U-Invent 9, VNUK)</title>
-    <meta name="description" content="ATM LAB — khối lập phương 100 mm đo mức độ gián đoạn trong phiên học. Website đo phản xạ Stroop, hiển thị Chỉ số Ổn định Phiên học (SSI) và lịch sử tiến bộ."/>
+    <title>FocusCube — Đo lường & Cải thiện Attention Span (U-Invent 9, VNUK)</title>
+    <meta name="description" content="FocusCube — khối lập phương 100 mm đo mức độ gián đoạn trong phiên học. Website đo phản xạ Stroop, hiển thị Chỉ số Ổn định Phiên học (SSI) và lịch sử tiến bộ."/>
     <link href="result_image-removebg-preview.png" rel="icon" type="image/png"/>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -107,6 +107,7 @@
         :fullscreen #s-word { font-size: 8rem; }
 
         @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+        @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
         .shake { animation: shake .4s cubic-bezier(.36,.07,.19,.97) both; }
         @keyframes flashGreen {
             0% { background-color: #DCFCE7; box-shadow: 0 0 0 2px #4ADE80, 0 0 26px rgba(74,222,128,.45); transform: scale(1.04); }
@@ -125,7 +126,7 @@
 
         input[type="email"]:focus { border-color: #6366F1 !important; box-shadow: 0 0 0 3px rgba(99,102,241,.18); }
 
-        /* ===== ATM LAB — khối 3D CSS (không dùng WebGL để nhẹ máy) ===== */
+        /* ===== FOCUSCUBE — khối 3D CSS (không dùng WebGL để nhẹ máy) ===== */
         .cube-stage {
             width: 190px; height: 190px; margin: 0 auto;
             perspective: 900px; perspective-origin: 50% 45%;
@@ -185,12 +186,12 @@
                 <span class="bg-indigo-50 p-1.5 rounded-lg group-hover:bg-indigo-100 transition duration-300 border border-indigo-100">
                     <i data-lucide="box" class="w-7 h-7 text-indigo-600" aria-hidden="true"></i>
                 </span>
-                <span class="text-xl font-extrabold tracking-tight header-brand">ATM LAB</span>
+                <span class="text-xl font-extrabold tracking-tight header-brand">FOCUSCUBE</span>
             </a>
             <div class="hidden lg:flex items-center gap-1">
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#home">Tổng quan</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#knowledge">Kiến thức</a>
-                <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#focuscube">ATM LAB</a>
+                <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#focuscube">FocusCube</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#stroop-test">Đo lường</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#results">Kết quả</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#audio-station">Âm nền</a>
@@ -205,7 +206,7 @@
         <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-indigo-100 p-4 space-y-2 shadow-xl absolute w-full z-50">
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#home">Trang chủ</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#knowledge">Kiến thức</a>
-            <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#focuscube">Kết nối ATM LAB</a>
+            <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#focuscube">Kết nối FocusCube</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#stroop-test">Đo lường</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#results">Kết quả &amp; SSI</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#audio-station">Âm nền hỗ trợ</a>
@@ -224,7 +225,7 @@
                         <span class="w-2 h-2 bg-amber-300 rounded-full status-dot" aria-hidden="true"></span> U-Invent 9 · Cuộc thi Sáng tạo KHCN dành cho học sinh THPT toàn quốc lần thứ 9 (VNUK)
                     </span>
                     <h1 class="reveal text-4xl md:text-6xl font-extrabold mb-6 leading-tight" style="transition-delay: 70ms;">
-                        ATM LAB<br/> <span class="text-amber-300 marker-highlight">theo dõi</span> sự tập trung
+                        FocusCube — <br/> <span class="text-amber-300 marker-highlight">đo</span> sự tập trung, không phán xét
                     </h1>
                     <p class="reveal text-lg md:text-2xl text-indigo-100 mb-10 max-w-3xl mx-auto font-medium leading-relaxed" style="transition-delay: 140ms;">
                         Một khối lập phương 100 mm đặt trên bàn học. Mỗi lần bạn xoay mặt đỏ lên trên,
@@ -233,7 +234,7 @@
                     </p>
                     <div class="reveal flex flex-col sm:flex-row justify-center gap-4" style="transition-delay: 210ms;">
                         <a href="#focuscube" class="btn-jelly bg-amber-400 text-amber-950 px-10 py-4 rounded-xl font-bold text-lg shadow-xl shadow-amber-900/20 hover:bg-amber-300 flex items-center justify-center gap-2 smooth-link">
-                            <i data-lucide="bluetooth" class="w-5 h-5" aria-hidden="true"></i> KẾT NỐI ATM LAB
+                            <i data-lucide="bluetooth" class="w-5 h-5" aria-hidden="true"></i> KẾT NỐI FOCUSCUBE
                         </a>
                         <a href="#stroop-test" class="btn-jelly bg-white/10 backdrop-blur-md text-white border border-white/25 px-10 py-4 rounded-xl font-bold text-lg shadow-xl hover:bg-white/20 hover:border-white/40 flex items-center justify-center gap-2 smooth-link">
                             <i data-lucide="zap" class="w-5 h-5" aria-hidden="true"></i> ĐO PHẢN XẠ (STROOP)
@@ -241,7 +242,7 @@
                     </div>
                     <div class="reveal mt-12 grid grid-cols-3 gap-3 max-w-2xl mx-auto" style="transition-delay: 280ms;">
                         <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">100 mm</div><div class="text-xs text-indigo-100 mt-1">Khối gỗ + mica khói</div></div>
-                        <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">5 phép đo</div><div class="text-xs text-indigo-100 mt-1">IMU · PIR · Lux · Mic · Stroop</div></div>
+                        <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">4 phép đo</div><div class="text-xs text-indigo-100 mt-1">IMU · Lux · Mic · Stroop</div></div>
                         <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">SSI 0–100</div><div class="text-xs text-indigo-100 mt-1">Chỉ số Ổn định phiên học</div></div>
                     </div>
                 </div>
@@ -328,16 +329,15 @@
             </div>
         </section>
 
-        <!-- ============ ATM LAB — KẾT NỐI THIẾT BỊ ============ -->
+        <!-- ============ FOCUSCUBE — KẾT NỐI THIẾT BỊ ============ -->
         <section class="section-padding" id="focuscube">
             <div class="text-center mb-12 reveal">
                 <span class="eyebrow block mb-3">02 · Thiết bị</span>
                 <h2 class="text-4xl font-extrabold text-indigo-950 mb-4 inline-flex items-center gap-3">
-                    <i data-lucide="box" class="text-indigo-600" aria-hidden="true"></i> Kết nối ATM LAB
+                    <i data-lucide="box" class="text-indigo-600" aria-hidden="true"></i> Kết nối FocusCube
                 </h2>
                 <p class="text-slate-500 max-w-2xl mx-auto text-lg">
-                    Kết nối bằng <b>Bluetooth</b> (BLE) hoặc <b>USB Serial</b>. Cube tự quyết định chế độ —
-                    website chỉ phản chiếu, không có nút chọn chế độ để tránh hai nguồn sự thật mâu thuẫn.
+                    Cube gửi dữ liệu qua <b>Wi-Fi</b> nhờ camera: máy tính hoặc điện thoại chỉ cần vào cùng Wi-Fi <b>"migel"</b> rồi mở <b>http://focuscube.local</b> (hoặc địa chỉ hiện trên màn hình cube). Cube tự quyết định chế độ — website chỉ phản chiếu dữ liệu.
                 </p>
             </div>
 
@@ -351,17 +351,19 @@
 
                         <div id="conn-banner" role="status" aria-live="polite"
                              class="mb-5 rounded-2xl border border-indigo-100 bg-indigo-50/60 px-4 py-3 text-sm font-medium text-indigo-900">
-                            Chưa kết nối thiết bị. Hãy cắm cáp USB hoặc bật Bluetooth trên ATM LAB.
+                            Chưa kết nối. Vào Wi-Fi “migel”, nhập địa chỉ camera (xem trên màn hình cube) rồi bấm “Kết nối Wi-Fi”.
                         </div>
 
+                        <div id="camAddrRow" class="mb-3">
+                            <label for="camAddr" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1">Địa chỉ camera</label>
+                            <input id="camAddr" type="text" inputmode="url" autocomplete="off" spellcheck="false"
+                                   placeholder="http://focuscube.local  hoặc  http://192.168.x.x (hiện trên màn hình cube)"
+                                   class="w-full rounded-xl border-2 border-indigo-200 px-4 py-3 font-mono text-sm focus:border-indigo-500 focus:outline-none">
+                        </div>
                         <div class="flex flex-col sm:flex-row gap-3">
-                            <button id="btnBle" type="button"
+                            <button id="btnWifi" type="button"
                                     class="btn-jelly flex-1 inline-flex items-center justify-center gap-2 bg-indigo-600 text-white font-bold px-6 py-4 rounded-xl hover:bg-indigo-700 shadow-lg shadow-indigo-200">
-                                <i data-lucide="bluetooth" class="w-5 h-5" aria-hidden="true"></i> Kết nối Bluetooth
-                            </button>
-                            <button id="btnSerial" type="button"
-                                    class="btn-jelly flex-1 inline-flex items-center justify-center gap-2 bg-white text-indigo-700 font-bold px-6 py-4 rounded-xl border-2 border-indigo-200 hover:border-indigo-400 hover:bg-indigo-50">
-                                <i data-lucide="usb" class="w-5 h-5" aria-hidden="true"></i> Kết nối USB
+                                <i data-lucide="wifi" class="w-5 h-5" aria-hidden="true"></i> Kết nối Wi-Fi
                             </button>
                             <button id="btnDisconnect" type="button" disabled
                                     class="btn-jelly inline-flex items-center justify-center gap-2 bg-slate-100 text-slate-600 font-bold px-6 py-4 rounded-xl border border-slate-200">
@@ -383,18 +385,18 @@
                                 <dd id="stCal" class="font-bold text-slate-700 mt-1">—</dd>
                             </div>
                             <div class="rounded-xl bg-slate-50 border border-slate-100 p-3">
-                                <dt class="text-slate-500 text-xs uppercase tracking-wider">Hệ số lux</dt>
-                                <dd id="stLuxK" class="font-bold text-slate-700 mt-1 font-mono">—</dd>
+                                <dt class="text-slate-500 text-xs uppercase tracking-wider">Camera</dt>
+                                <dd id="stCam" class="font-bold text-slate-700 mt-1">—</dd>
                             </div>
                         </dl>
 
                         <details class="mt-6 group">
                             <summary class="cursor-pointer text-sm font-bold text-indigo-700 hover:text-indigo-900">
-                                Nhập dữ liệu thủ công (dự phòng khi Web Serial / BLE không khả dụng)
+                                Nhập dữ liệu thủ công (dự phòng khi không kết nối được Wi-Fi)
                             </summary>
                             <div class="mt-3">
                                 <label for="manualData" class="block text-sm text-slate-600 mb-2">
-                                    Dán các dòng JSON kiểu <code>{"t":"res", …}</code> lấy từ Serial Monitor.
+                                    Dán các dòng JSON kiểu <code>{"t":"res", …}</code> hoặc <code>{"t":"camera_res", …}</code> lấy từ Serial Monitor.
                                 </label>
                                 <textarea id="manualData" rows="4" placeholder='{"t":"res","ssi":73.8,…}'
                                           class="w-full px-4 py-3 rounded-xl bg-white border border-indigo-200 text-slate-700 font-mono text-xs focus:outline-none"></textarea>
@@ -408,11 +410,11 @@
                     <!-- Bảng chế độ -->
                     <div class="bg-white rounded-3xl border border-indigo-100 shadow-sm p-6 md:p-8 reveal">
                         <h3 class="text-xl font-bold text-indigo-950 mb-4 flex items-center gap-2">
-                            <i data-lucide="layout-grid" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Sáu mặt của ATM LAB
+                            <i data-lucide="layout-grid" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Sáu mặt của FocusCube
                         </h3>
                         <div class="overflow-x-auto">
                             <table class="w-full text-sm border-collapse min-w-[520px]">
-                                <caption class="sr-only">Bảng tra cứu 6 mặt ATM LAB và chế độ tương ứng</caption>
+                                <caption class="sr-only">Bảng tra cứu 6 mặt FocusCube và chế độ tương ứng</caption>
                                 <thead>
                                     <tr class="text-left text-slate-500 text-xs uppercase tracking-wider">
                                         <th scope="col" class="py-2 pr-4">Mặt</th>
@@ -433,14 +435,14 @@
                         <h3 class="text-lg font-bold mb-1">Trạng thái cube</h3>
                         <p id="faceLabel" class="text-indigo-200 text-sm mb-5" aria-live="polite">Chưa nhận dữ liệu từ thiết bị.</p>
 
-                        <div class="cube-stage" id="cubeStage" role="img" aria-label="Mô phỏng khối ATM LAB, mặt đang hướng lên chưa xác định">
+                        <div class="cube-stage" id="cubeStage" role="img" aria-label="Mô phỏng khối FocusCube, mặt đang hướng lên chưa xác định">
                             <div class="cube-scene" id="cubeScene">
                                 <div class="cube-face fc-screen"><i data-lucide="monitor" class="w-6 h-6" aria-hidden="true"></i><span>Màn hình</span><span class="fc-face-tag">Xem kết quả</span></div>
                                 <div class="cube-face fc-black"><i data-lucide="moon" class="w-6 h-6" aria-hidden="true"></i><span>Đen</span><span class="fc-face-tag">Tắt</span></div>
                                 <div class="cube-face fc-red"><i data-lucide="timer" class="w-6 h-6" aria-hidden="true"></i><span>Đỏ</span><span class="fc-face-tag">Pomodoro 25'</span></div>
                                 <div class="cube-face fc-blue"><i data-lucide="waves" class="w-6 h-6" aria-hidden="true"></i><span>Xanh</span><span class="fc-face-tag">Deep Work 45'</span></div>
-                                <div class="cube-face fc-yellow"><i data-lucide="zap" class="w-6 h-6" aria-hidden="true"></i><span>Vàng</span><span class="fc-face-tag">Stroop</span></div>
-                                <div class="cube-face fc-white"><i data-lucide="sun" class="w-6 h-6" aria-hidden="true"></i><span>Trắng</span><span class="fc-face-tag">Đèn bàn</span></div>
+                                <div class="cube-face fc-yellow"><i data-lucide="hourglass" class="w-6 h-6" aria-hidden="true"></i><span>Vàng</span><span class="fc-face-tag">Kiểm tra 15'</span></div>
+                                <div class="cube-face fc-white"><i data-lucide="zap" class="w-6 h-6" aria-hidden="true"></i><span>Trắng</span><span class="fc-face-tag">Stroop</span></div>
                             </div>
                         </div>
                         <div class="cube-shadow" aria-hidden="true"></div>
@@ -449,9 +451,9 @@
                             <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Còn lại</dt><dd id="tRemain" class="font-mono font-bold text-lg mt-1">—</dd></div>
                             <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Đã học</dt><dd id="tElapsed" class="font-mono font-bold text-lg mt-1">—</dd></div>
                             <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Ánh sáng</dt><dd id="tLux" class="font-mono font-bold text-lg mt-1">—</dd></div>
-                            <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Đèn bù sáng</dt><dd id="tLed" class="font-mono font-bold text-lg mt-1">—</dd></div>
+                            <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Camera</dt><dd id="tCam" class="font-bold text-sm mt-1">—</dd></div>
                             <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Đổi mặt</dt><dd id="tFlip" class="font-mono font-bold text-lg mt-1">—</dd></div>
-                            <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Rời bàn / ồn</dt><dd id="tAbsent" class="font-mono font-bold text-lg mt-1">—</dd></div>
+                            <div class="rounded-xl bg-white/10 p-3"><dt class="text-indigo-200 text-xs uppercase tracking-wider">Nhấc khối</dt><dd id="tLift" class="font-mono font-bold text-lg mt-1">—</dd></div>
                         </dl>
                     </div>
 
@@ -459,6 +461,37 @@
                         <h3 class="text-lg font-bold text-indigo-950 mb-3">Chuỗi ngày học</h3>
                         <div class="flex items-end gap-2" id="streakBars" aria-hidden="true"></div>
                         <p id="streakText" class="text-sm text-slate-600 mt-3">Chưa có phiên nào được lưu.</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-indigo-100 shadow-sm p-6 reveal" id="camCard">
+                        <h3 class="text-lg font-bold text-indigo-950 mb-1 flex items-center gap-2">
+                            <i data-lucide="camera" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Báo cáo camera AI
+                        </h3>
+                        <p id="camSummary" class="text-sm text-slate-600 mb-4" aria-live="polite">Chưa có báo cáo camera. Báo cáo đến sau khi phiên học kết thúc và AI phân tích xong ảnh.</p>
+                        <dl class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-sm">
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Ảnh đã chụp</dt><dd id="camCaptured" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">AI đã phân tích</dt><dd id="camAnalyzed" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Đợt gián đoạn</dt><dd id="camEpisodes" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Không rõ</dt><dd id="camUnknown" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Ảnh có điện thoại</dt><dd id="camPhone" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Nhìn chỗ khác</dt><dd id="camAway" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                            <div class="rounded-xl bg-slate-50 border border-slate-100 p-3"><dt class="text-slate-500 text-xs">Lỗi AI</dt><dd id="camFailed" class="font-mono font-bold text-slate-800 mt-1">—</dd></div>
+                        </dl>
+                        <p class="text-xs text-slate-400 mt-3">Ước lượng hành vi qua ảnh, không đo mức tập trung của não. Đơn vị: số ảnh (1 ảnh/giây).</p>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-indigo-100 shadow-sm p-6 reveal" id="stroopCard">
+                        <h3 class="text-lg font-bold text-indigo-950 mb-1 flex items-center gap-2">
+                            <i data-lucide="zap" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Lịch sử Stroop
+                        </h3>
+                        <p class="text-sm text-slate-600 mb-3">Làm bài <b>trước</b> khi lật mặt học → mốc "trước phiên". Làm <b>trong giờ nghỉ / màn tổng kết</b> → "sau phiên" (cube tính thêm thành phần Δ). Game Stroop trên mặt Trắng của cube cũng được lưu ở đây (cube giữ 20 game gần nhất, tự đồng bộ khi website kết nối).</p>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-sm text-left">
+                                <thead class="text-xs text-slate-500 uppercase"><tr><th class="py-2 pr-3">Thời điểm</th><th class="py-2 pr-3">Loại</th><th class="py-2 pr-3">Phản xạ TB</th><th class="py-2">Sai</th></tr></thead>
+                                <tbody id="stroopRows"></tbody>
+                            </table>
+                        </div>
+                        <p id="stroopEmpty" class="text-sm text-slate-400 mt-2">Chưa có lượt Stroop nào.</p>
                     </div>
                 </div>
             </div>
@@ -589,7 +622,7 @@
                                     <tbody id="historyRows" class="text-slate-600"></tbody>
                                 </table>
                             </div>
-                            <p id="historyEmpty" class="text-sm text-slate-400 mt-3">Chưa có lịch sử. Hoàn tất một phiên ATM LAB để dữ liệu xuất hiện ở đây.</p>
+                            <p id="historyEmpty" class="text-sm text-slate-400 mt-3">Chưa có lịch sử. Hoàn tất một phiên FocusCube để dữ liệu xuất hiện ở đây.</p>
                         </div>
                     </div>
                 </div>
@@ -657,7 +690,7 @@
                     </div>
                     <div>
                         <span class="eyebrow block mb-3" style="color:#7C3AED;">Lưu ý phương pháp</span>
-                        <h2 class="text-3xl font-extrabold text-indigo-950 mb-6 flex items-center gap-3"><i data-lucide="quote" class="w-6 h-6 text-violet-600" aria-hidden="true"></i> Điều ATM LAB không nói</h2>
+                        <h2 class="text-3xl font-extrabold text-indigo-950 mb-6 flex items-center gap-3"><i data-lucide="quote" class="w-6 h-6 text-violet-600" aria-hidden="true"></i> Điều FocusCube không nói</h2>
                         <div class="bg-gradient-to-br from-indigo-600 to-violet-600 p-8 rounded-[2rem] text-white shadow-xl shadow-indigo-200 relative overflow-hidden">
                             <i data-lucide="quote" class="absolute top-6 right-6 text-white/15 w-16 h-16" aria-hidden="true"></i>
                             <ul class="mb-6 relative z-10 pt-2 leading-relaxed text-lg text-indigo-50 space-y-3 list-disc pl-5">
@@ -695,7 +728,7 @@
                     <div>
                         <div class="flex items-center gap-2 mb-6">
                             <i data-lucide="box" class="w-8 h-8 text-indigo-600" aria-hidden="true"></i>
-                            <span class="font-bold text-2xl text-indigo-950 tracking-tight">ATM LAB</span>
+                            <span class="font-bold text-2xl text-indigo-950 tracking-tight">FOCUSCUBE</span>
                         </div>
                         <p class="text-slate-500 mb-6 max-w-sm">
                             U-Invent 9 · Cuộc thi Sáng tạo KHCN dành cho học sinh THPT toàn quốc lần thứ 9 (VNUK).<br>
@@ -715,7 +748,7 @@
                         <p id="newsletterMsg" class="text-sm mt-3" role="status" aria-live="polite"></p>
                     </div>
                 </div>
-                <div class="mt-8 text-center text-xs text-slate-400">© 2026 ATM LAB · Attention Metrics Lab. All rights reserved.</div>
+                <div class="mt-8 text-center text-xs text-slate-400">© 2026 FocusCube · Attention Metrics Lab. All rights reserved.</div>
             </div>
         </footer>
     </main>
@@ -950,9 +983,32 @@
             $('#s-eval').innerText = avg < 1.5
                 ? 'Phản xạ nhanh trong nhiệm vụ này. Hãy thử lại ở phiên khác để xem độ ổn định.'
                 : 'Phản xạ chậm hơn trong nhiệm vụ này — đây là một tín hiệu để rèn, không phải để phán xét.';
-            stroopPostRt = Math.round(avg * 1000);
-            stroopPostErr = s_postErrCount || 0;
-            if (window.FocusCubeApp) window.FocusCubeApp.onStroopResult(stroopPostRt, stroopPostErr);
+            const rtMs = Math.round(avg * 1000), errs = s_postErrCount || 0;
+            const app = window.FocusCubeApp;
+            const st = app && app.lastState;
+            const linked = !!(app && Transport.write);
+            let kind, note;
+            // "Sau phiên": trong giờ nghỉ / màn tổng kết, hoặc tối đa 30 phút sau khi phiên kết thúc
+            // (kể cả khi đã lật cube sang mặt khác), miễn là chưa bắt đầu phiên mới.
+            let lastEnd = 0; try { lastEnd = +localStorage.getItem(KEY_LAST_END) || 0; } catch (e) {}
+            const inNewSession = st && [1, 2, 3, 4].includes(st.ph);
+            const afterSession = linked && st && (st.ph === 5 || st.ph === 6 || (!inNewSession && Date.now() - lastEnd < 30 * 60000));
+            if (afterSession) {
+                if (st.mode === 4) Transport.write('STROOP_SHOW ' + rtMs + ' ' + errs).catch(() => {});
+                kind = 'post'; stroopPostRt = rtMs; stroopPostErr = errs;
+                app.onStroopResult(rtMs, errs);
+                note = 'Đã lưu vào TỔNG KẾT phiên vừa rồi (Stroop sau phiên). Có bài trước phiên thì SSI có thêm thành phần Δ.';
+            } else if (linked && st && st.mode === 4) {
+                kind = 'free';
+                Transport.write('STROOP_SHOW ' + rtMs + ' ' + errs).catch(() => {});
+                note = 'Đã lưu và hiện kết quả lên màn hình cube.';
+            } else {
+                kind = 'pre'; stroopPreRt = rtMs;   // gửi cho cube khi phiên bắt đầu (pha 1–3)
+                note = linked ? 'Đã lưu làm mốc TRƯỚC phiên — sẽ gửi cho cube khi bạn lật mặt học.' :
+                    'Đã lưu làm mốc TRƯỚC phiên. Kết nối cube rồi lật mặt học để dùng mốc này.';
+            }
+            saveStroopEntry({ at: Date.now(), kind: kind, rtMs: rtMs, errors: errs, source: 'web' });
+            $('#s-eval').innerText += ' ' + note;
         }
         let s_postErrCount = 0;
         // đếm lỗi trong lượt chơi vừa rồi
@@ -1008,7 +1064,7 @@
                 let advice = '';
                 if (q_score <= 8) advice = 'Bạn kiểm soát khá tốt! Hãy duy trì nhé. 👍';
                 else if (q_score <= 14) advice = 'Cảnh báo nhẹ! Bạn nên bớt dùng điện thoại lại. ⚠️';
-                else advice = 'Có dấu hiệu gián đoạn nhiều — thử dùng ATM LAB để đo và theo dõi nhé. 🚨';
+                else advice = 'Có dấu hiệu gián đoạn nhiều — thử dùng FocusCube để đo và theo dõi nhé. 🚨';
                 $('#q-msg').innerText = advice;
                 return;
             }
@@ -1033,7 +1089,7 @@
         }
 
         /* =========================================================
-           6. ATM LAB — kết nối: Web Serial + Web Bluetooth
+           6. FOCUSCUBE — kết nối: Wi-Fi qua camera
            ========================================================= */
         const connBanner = $('#conn-banner');
         function setConnBanner(msg, kind) {
@@ -1048,10 +1104,10 @@
         const FACES = {
             0: { key: 'screen', name: 'Màn hình',  mode: 'RESULTS',  min: 0,  note: 'Xem kết quả & lịch sử',      cls: 'fc-screen', rot: 'rotateX(0deg)' },
             1: { key: 'black',  name: 'Đen',       mode: 'OFF',      min: 0,  note: 'Tắt',                       cls: 'fc-black',  rot: 'rotateX(180deg)' },
-            2: { key: 'red',    name: 'Đỏ',        mode: 'POMODORO', min: 25, note: 'Pomodoro 25 phút',          cls: 'fc-red',    rot: 'rotateX(90deg)' },
-            3: { key: 'blue',   name: 'Xanh dương',mode: 'DEEPWORK', min: 45, note: 'Deep Work 45 phút',         cls: 'fc-blue',   rot: 'rotateY(-90deg)' },
-            4: { key: 'yellow', name: 'Vàng',      mode: 'STROOP',   min: 0,  note: 'Đo nhanh phản xạ',          cls: 'fc-yellow',rot: 'rotateX(-90deg)' },
-            5: { key: 'white',  name: 'Trắng',     mode: 'LAMP',     min: 0,  note: 'Đèn bàn bù sáng',           cls: 'fc-white',  rot: 'rotateY(90deg)' }
+            2: { key: 'red',    name: 'Đỏ',        mode: 'POMODORO', min: 25, note: 'Pomodoro 25 phút + nghỉ 5', cls: 'fc-red',    rot: 'rotateX(90deg)' },
+            3: { key: 'blue',   name: 'Xanh dương',mode: 'DEEPWORK', min: 45, note: 'Deep Work 45 phút + nghỉ 10', cls: 'fc-blue', rot: 'rotateY(-90deg)' },
+            4: { key: 'white',  name: 'Trắng',     mode: 'STROOP',   min: 0,  note: 'Game phản xạ Stroop',       cls: 'fc-white',  rot: 'rotateY(90deg)' },
+            5: { key: 'yellow', name: 'Vàng',      mode: 'CHECK15',  min: 15, note: 'Kiểm tra 15 phút, xem kết quả ngay', cls: 'fc-yellow', rot: 'rotateX(-90deg)' }
         };
 
         // Bảng chế độ (render 1 lần)
@@ -1072,26 +1128,22 @@
             if (!f) {
                 cubeScene.style.transform = 'rotateX(-18deg) rotateY(-28deg)';
                 $('#faceLabel').textContent = 'Cube đang được cầm / nằm nghiêng — mặt hướng lên chưa xác định.';
-                $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối ATM LAB, mặt đang hướng lên chưa xác định');
+                $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối FocusCube, mặt đang hướng lên chưa xác định');
                 return;
             }
             cubeScene.style.transform = f.rot;
             $('#faceLabel').textContent = 'Mặt hướng lên: ' + f.name + ' · Chế độ ' + f.mode;
-            $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối ATM LAB. Mặt đang hướng lên: ' + f.name + ', chế độ ' + f.mode);
+            $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối FocusCube. Mặt đang hướng lên: ' + f.name + ', chế độ ' + f.mode);
         }
         applyFace(-1);
 
-        /* ---- Lớp giao tiếp chung cho cả Serial và BLE ---- */
-        const Transport = {
-            kind: null,        // 'serial' | 'ble'
-            write: null,       // async (string) => void
-            onLine: null,
-            onError: null
-        };
+        /* ---- Kết nối Wi-Fi: website ⇄ camera (HTTP) ⇄ cube (ESP-NOW). Không cần cáp, không cần Bluetooth. ---- */
+        const Transport = { kind: null, write: null };
+        let lastHello = null;
 
         function handleLine(line) {
             const raw = line.trim();
-            if (!raw || raw[0] !== '{') return;   // bỏ qua log '#' theo giao thức
+            if (!raw || raw[0] !== '{') return;   // bỏ qua dòng '#' và dòng hỏng
             let msg;
             try { msg = JSON.parse(raw); }
             catch (e) { console.warn('[FocusCube] JSON lỗi:', raw); return; }
@@ -1100,141 +1152,119 @@
             catch (e) { console.error('[FocusCube] lỗi xử lý message:', e); }
         }
 
-        /* ---- Web Serial (USB) ---- */
-        let serialPort = null, serialReader = null, serialKeepAlive = false;
-        async function connectSerial() {
-            if (!('serial' in navigator)) {
-                setConnBanner('Trình duyệt này không hỗ trợ Web Serial. Hãy dùng Chrome/Edge trên máy tính, hoặc kết nối bằng Bluetooth.', 'error');
-                return;
-            }
-            try {
-                setConnBanner('Đang chờ bạn chọn cổng USB của ATM LAB…', 'warn');
-                serialPort = await navigator.serial.requestPort({
-                    filters: [{ usbVendorId: 0x10C4 }, { usbVendorId: 0x1A86 }]
-                });
-                await serialPort.open({ baudRate: 115200 });
-                // Tránh auto-reset làm ESP32 khởi động lại giữa phiên (spec 9.4).
-                if (serialPort.setSignals) {
-                    try { await serialPort.setSignals({ dataTerminalReady: false, requestToSend: false }); } catch (e) { /* ignore */ }
-                }
-                Transport.kind = 'serial';
-                Transport.write = (str) => serialPort.writer.write(str + '\n');
-                serialKeepAlive = true;
-                readSerial();
-                setConnBanner('Đã mở cổng USB. Đang chờ dữ liệu từ ATM LAB…', 'ok');
-                $('#btnDisconnect').disabled = false;
-            } catch (err) {
-                if (err && err.name === 'NotFoundError') {
-                    setConnBanner('Bạn đã hủy chọn cổng. Không có gì thay đổi.', 'warn');
-                } else {
-                    console.error(err);
-                    setConnBanner('Không mở được cổng USB: ' + (err && err.message ? err.message : 'lỗi không xác định') + '. Thử rút/cắm lại cáp hoặc dùng Bluetooth.', 'error');
-                }
-            }
+        const KEY_CAM_ADDR = 'focuscube.cameraUrl';
+        // Trang mở từ chính camera (http://focuscube.local hoặc http://IP) → dùng luôn địa chỉ đó.
+        const servedByCamera = location.protocol === 'http:' && !['localhost', '127.0.0.1', ''].includes(location.hostname);
+        let wifiBase = '', wifiOn = false, wifiSince = 0, wifiBoot = null, wifiCubeSeen = false, wifiFailures = 0;
+        let helloTimer = null;
+
+        function cameraBase() {
+            if (servedByCamera) return location.origin;
+            let v = ($('#camAddr').value || '').trim() || 'http://focuscube.local';
+            if (!/^https?:\/\//i.test(v)) v = 'http://' + v;
+            return v.replace(/\/+$/, '');
         }
-        async function readSerial() {
-            const decoder = new TextDecoderStream();
-            let buffer = '';
+        async function wifiWrite(cmd) {
+            const r = await fetch(wifiBase + '/api/cmd', { method: 'POST', body: cmd, headers: { 'Content-Type': 'text/plain' }, cache: 'no-store' });
+            if (!r.ok) throw new Error(r.status === 503 ? 'camera chưa thấy cube' : 'HTTP ' + r.status);
+        }
+        // Đồng hồ máy này → cube (cube cũng tự lấy giờ NTP từ camera).
+        function sendClock() {
+            if (Transport.write) Transport.write('TIME ' + Math.floor(Date.now() / 1000)).catch(() => {});
+        }
+        // Gửi PING tới khi cube trả "hello" (tối đa 4 lần, mỗi 1,5 s).
+        function waitForHello() {
+            let tries = 0;
+            clearInterval(helloTimer);
+            lastHello = null;
+            helloTimer = setInterval(() => {
+                if (lastHello || !Transport.write) { clearInterval(helloTimer); return; }
+                if (++tries > 4) {
+                    clearInterval(helloTimer);
+                    setConnBanner('Camera đã kết nối nhưng cube chưa trả lời. Kiểm tra cube đã bật và đang chạy firmware mới (cùng phiên bản với camera).', 'warn');
+                    return;
+                }
+                Transport.write('PING').catch(() => {});
+            }, 1500);
+        }
+        async function greetCube() {
+            await wifiWrite('PING').catch(() => {});
+            sendClock();
+            waitForHello();
+        }
+        // Một lần hỏi camera: "#next N boot B cube 0/1" rồi các dòng JSON mới.
+        async function pollOnce() {
+            const ctl = new AbortController();
+            const timer = setTimeout(() => ctl.abort(), 4000);
             try {
-                serialReader = serialPort.readable.pipeThrough(decoder).getReader();
-                while (serialKeepAlive) {
-                    const { value, done } = await serialReader.read();
-                    if (done) break;
-                    buffer += value;
-                    let idx;
-                    while ((idx = buffer.indexOf('\n')) !== -1) {
-                        const line = buffer.slice(0, idx).replace(/\r$/, '');
-                        buffer = buffer.slice(idx + 1);
-                        handleLine(line);
+                const r = await fetch(wifiBase + '/api/poll?since=' + wifiSince, { cache: 'no-store', signal: ctl.signal });
+                if (!r.ok) throw new Error('HTTP ' + r.status);
+                const lines = (await r.text()).split('\n');
+                const m = (lines.shift() || '').match(/^#next (\d+) boot (\d+) cube (\d)/);
+                if (!m) throw new Error('Địa chỉ này không phải camera FocusCube');
+                wifiBoot = m[2];
+                wifiSince = parseInt(m[1], 10);
+                lines.forEach(handleLine);
+                return m[3] === '1';
+            } finally { clearTimeout(timer); }
+        }
+        async function wifiLoop() {
+            while (wifiOn) {
+                try {
+                    const cube = await pollOnce();
+                    if (wifiFailures >= 3) setConnBanner('Đã kết nối lại camera.', 'ok');
+                    wifiFailures = 0;
+                    if (cube && !wifiCubeSeen) { wifiCubeSeen = true; greetCube(); }
+                    else if (!cube && wifiCubeSeen) {
+                        wifiCubeSeen = false;
+                        setConnBanner('Camera vẫn kết nối nhưng mất liên lạc với cube. Bật cube và để gần camera — sẽ tự nối lại.', 'warn');
                     }
-                    if (buffer.length > 4096) buffer = buffer.slice(-2048); // chống tràn buffer
+                } catch (e) {
+                    if (++wifiFailures === 3) setConnBanner('Mất kết nối camera (' + wifiBase + '). Kiểm tra máy này và camera cùng vào Wi-Fi "migel". Đang thử lại…', 'error');
                 }
-            } catch (err) {
-                if (serialKeepAlive) {
-                    console.error(err);
-                    setConnBanner('Mất kết nối USB: ' + (err && err.message ? err.message : 'cáp bị rút?') + '. Cube vẫn chạy độc lập trên màn TFT.', 'error');
-                }
-            } finally {
-                if (serialReader) { try { serialReader.releaseLock(); } catch (e) {} serialReader = null; }
+                await new Promise((res) => setTimeout(res, wifiFailures ? 1500 : 500));
             }
         }
-        async function disconnectSerial() {
-            serialKeepAlive = false;
-            try { if (serialReader) { await serialReader.cancel(); } } catch (e) {}
-            try { if (serialPort) await serialPort.close(); } catch (e) {}
-            serialPort = null;
-        }
-
-        /* ---- Web Bluetooth (BLE UART bridge, ví dụ ESP32 BLE-UART) ---- */
-        const NUS_SERVICE = '6e400001-b5a3-f393-e0a9-e50e24dcca9e';
-        const NUS_RX = '6e400002-b5a3-f393-e0a9-e50e24dcca9e';
-        const NUS_TX = '6e400003-b5a3-f393-e0a9-e50e24dcca9e';
-        let bleDevice = null, bleServer = null, bleChar = null, bleTextDecoder = null;
-
-        async function connectBle() {
-            if (!navigator.bluetooth) {
-                setConnBanner('Trình duyệt này không hỗ trợ Web Bluetooth. Hãy dùng Chrome/Edge trên máy tính hoặc Android, hoặc kết nối bằng USB.', 'error');
+        async function connectWifi() {
+            if (wifiOn) await disconnectAll(true);
+            wifiBase = cameraBase();
+            if (location.protocol === 'https:' && /^http:/i.test(wifiBase)) {
+                setConnBanner('Trang đang mở bằng https:// nên trình duyệt chặn kết nối tới camera. Hãy mở thẳng địa chỉ camera: ' + wifiBase, 'error');
                 return;
             }
+            if (!servedByCamera) { try { localStorage.setItem(KEY_CAM_ADDR, $('#camAddr').value.trim()); } catch (e) {} }
+            setConnBanner('Đang kết nối camera ' + wifiBase + '…', 'warn');
+            wifiSince = 0; wifiBoot = null; wifiCubeSeen = false; wifiFailures = 0;
             try {
-                setConnBanner('Đang tìm ATM LAB trong tầm Bluetooth… (đảm bảo đã bật Bluetooth trên cube)', 'warn');
-                bleDevice = await navigator.bluetooth.requestDevice({
-                    filters: [{ services: [NUS_SERVICE] }, { namePrefix: 'FocusCube' }],
-                    optionalServices: [NUS_SERVICE]
-                });
-                bleDevice.addEventListener('gattserverdisconnected', onBleDisconnected);
-                bleServer = await bleDevice.gatt.connect();
-                const svc = await bleServer.getPrimaryService(NUS_SERVICE);
-                bleChar = await svc.getCharacteristic(NUS_TX);
-                await bleChar.startNotifications();
-                bleTextDecoder = new TextDecoder();
-                bleChar.addEventListener('characteristicvaluechanged', (ev) => {
-                    const text = bleTextDecoder.decode(ev.target.value);
-                    text.split('\n').forEach(handleLine);
-                });
-
-                const txChar = await svc.getCharacteristic(NUS_RX);
-                Transport.kind = 'ble';
-                Transport.write = async (str) => {
-                    const data = new TextEncoder().encode(str);
-                    if (txChar.writeValueWithoutResponse) await txChar.writeValueWithoutResponse(data);
-                    else await txChar.writeValue(data);
-                };
+                const cube = await pollOnce();
+                wifiOn = true;
+                Transport.kind = 'wifi'; Transport.write = wifiWrite;
                 $('#btnDisconnect').disabled = false;
-                setConnBanner('Đã kết nối Bluetooth tới ' + (bleDevice.name || 'thiết bị') + '. Đang chờ dữ liệu…', 'ok');
-            } catch (err) {
-                if (err && err.name === 'NotFoundError') {
-                    setConnBanner('Bạn đã hủy chọn thiết bị Bluetooth.', 'warn');
-                } else {
-                    console.error(err);
-                    setConnBanner('Không kết nối được Bluetooth: ' + (err && err.message ? err.message : 'lỗi không xác định') + '.', 'error');
-                }
+                $('#stLink').textContent = 'Wi-Fi';
+                if (cube) { wifiCubeSeen = true; setConnBanner('Đã kết nối camera. Đang chờ cube trả lời…', 'ok'); greetCube(); }
+                else setConnBanner('Đã kết nối camera, nhưng camera chưa thấy cube. Bật cube và để gần camera — sẽ tự nối.', 'warn');
+                wifiLoop();
+            } catch (e) {
+                setConnBanner('Không kết nối được camera tại ' + wifiBase + '. Kiểm tra: (1) máy này đang vào Wi-Fi "migel"; (2) camera đã bật và vào Wi-Fi — màn hình cube hiện "Web: http://…"; (3) nhập đúng địa chỉ đó vào ô phía trên rồi bấm lại.', 'error');
             }
         }
-        function onBleDisconnected() {
-            setConnBanner('Thiết bị Bluetooth đã ngắt kết nối. Phiên đang chạy có thể bị gián đoạn.', 'warn');
-            $('#btnDisconnect').disabled = true;
-        }
-
-        async function disconnectAll() {
-            try { await disconnectSerial(); } catch (e) {}
-            try { if (bleChar) { bleChar.removeEventListener('characteristicvaluechanged', onBleValue); bleChar.stopNotifications(); } } catch (e) {}
-            try { if (bleDevice && bleDevice.gatt.connected) bleDevice.gatt.disconnect(); } catch (e) {}
-            bleChar = null; bleDevice = null; bleServer = null;
+        async function disconnectAll(silent) {
+            wifiOn = false;
+            clearInterval(helloTimer);
             Transport.kind = null; Transport.write = null;
             $('#btnDisconnect').disabled = true;
             $('#stLink').textContent = '—';
-            setConnBanner('Đã ngắt kết nối thiết bị.', 'warn');
+            if (!silent) setConnBanner('Đã ngắt kết nối.', 'warn');
         }
-        function onBleValue() { /* giữ tham chiếu để removeEventListener không lỗi */ }
 
-        $('#btnBle').addEventListener('click', connectBle);
-        $('#btnSerial').addEventListener('click', connectSerial);
-        $('#btnDisconnect').addEventListener('click', disconnectAll);
-
-        // Cảnh báo nếu trình duyệt không hỗ trợ bất kỳ kết nối nào
-        if (!('serial' in navigator) && !navigator.bluetooth) {
-            setConnBanner('Trình duyệt này không hỗ trợ Web Serial lẫn Web Bluetooth. Hãy mở website bằng Chrome/Edge trên máy tính (http://localhost hoặc https://). Cube vẫn chạy độc lập.', 'error');
+        $('#btnWifi').addEventListener('click', connectWifi);
+        $('#btnDisconnect').addEventListener('click', () => disconnectAll(false));
+        $('#camAddr').addEventListener('keydown', (e) => { if (e.key === 'Enter') connectWifi(); });
+        if (servedByCamera) {
+            $('#camAddrRow').style.display = 'none';
+            setTimeout(connectWifi, 300);               // mở từ camera: tự kết nối
+        } else {
+            try { $('#camAddr').value = localStorage.getItem(KEY_CAM_ADDR) || ''; } catch (e) {}
         }
 
         /* =========================================================
@@ -1244,9 +1274,8 @@
         const COMPONENTS = [
             { key: 'A',     label: 'Tuân thủ cam kết', weight: WEIGHTS.A,     desc: 'Thời gian giữ đúng mặt phiên học' },
             { key: 'E',     label: 'Điều kiện môi trường', weight: WEIGHTS.E, desc: 'Ánh sáng (BH1750) + sự kiện ồn (MAX9814)' },
-            { key: 'B',     label: 'Vắng mặt',         weight: WEIGHTS.B,     desc: 'Số lần rời bàn > 90 giây (PIR)' },
             { key: 'D',     label: 'Gián đoạn chủ động', weight: WEIGHTS.D,  desc: 'Số lần đổi mặt (MPU6050)' },
-            { key: 'delta', label: 'Thay đổi phản xạ',  weight: WEIGHTS.delta, desc: 'So sánh Stroop trước / sau phiên' }
+            { key: 'delta', label: 'Phản xạ',  weight: WEIGHTS.delta, desc: 'Stroop sau phiên (so với trước phiên nếu có)' }
         ];
 
         function luxScore(x) {
@@ -1257,39 +1286,36 @@
         }
         function roundHalfUp(x) { return Math.floor(x + 0.5); }
 
+        // Giống hệt score() trong DevKit.ino: chỉ tính thành phần có cảm biến (mask),
+        // chuẩn hóa lại trọng số, không tính khi phiên bị huỷ hoặc < 10 phút.
         function computeSSI(res) {
             const plannedMin = res.pm || res.plannedMin || 25;
             const plannedS = plannedMin * 60;
-            const tValid = (res.tv || 0) / 1000;                       // giây
-            const A = clamp(tValid / plannedS, 0, 1);
+            const mask = res.mask != null ? res.mask : 7;           // dữ liệu cũ không có mask: coi như đủ cảm biến
+            const A = clamp((res.tv || 0) / 1000 / plannedS, 0, 1);
 
-            const E_light = clamp(res.Elight != null ? res.Elight : luxScore(res.luxAvg || 0), 0, 1);
-            const nAllowedNoise = Math.max(1, roundHalfUp(plannedMin / 12.5));
-            const E_noise = 1 / (1 + (res.noise || 0) / nAllowedNoise);
-            const E = clamp(0.6 * E_light + 0.4 * E_noise, 0, 1);
-
-            const nAllowedAbs = Math.max(1, roundHalfUp(plannedMin / 25));
-            const B = 1 / (1 + (res.abs || 0) / nAllowedAbs);
-
-            const nAllowedFlip = Math.max(1, roundHalfUp(plannedMin / 12.5));
-            const D = 1 / (1 + (res.flip || 0) / nAllowedFlip);
+            let eSum = 0, eW = 0;
+            if ((mask & 1) && res.Elight != null) { eSum += 0.6 * clamp(res.Elight, 0, 1); eW += 0.6; }
+            if (mask & 2) { eSum += 0.4 / (1 + (res.noise || 0) / Math.max(1, roundHalfUp(plannedMin / 12.5))); eW += 0.4; }
+            const E = eW ? eSum / eW : null;
+            const D = 1 / (1 + (res.flip || 0) / Math.max(1, roundHalfUp(plannedMin / 12.5)));
 
             let delta = null;
             if (res.pre && res.post) {
                 const r = (res.pre - res.post) / res.pre;
-                delta = clamp(0.5 + 1.5 * r, 0, 1);
-                delta = clamp(delta - 0.10 * (res.err || 0), 0, 1);
+                delta = clamp(clamp(0.5 + 1.5 * r, 0, 1) - 0.10 * (res.err || 0), 0, 1);
+            } else if (res.post) {
+                // Chỉ có bài SAU phiên: chấm theo chính thời gian phản xạ (400 ms = 100, 1600 ms = 0), giống cube.
+                delta = clamp(clamp((1600 - res.post) / 1200, 0, 1) - 0.10 * (res.err || 0), 0, 1);
             }
-
-            let total, parts;
-            if (delta == null) {
-                total = 100 * (WEIGHTS.A * A + WEIGHTS.E * E + WEIGHTS.B * B + WEIGHTS.D * D) / 0.90;
-                parts = { A: A, E: E, B: B, D: D, delta: null };
-            } else {
-                total = 100 * (WEIGHTS.A * A + WEIGHTS.E * E + WEIGHTS.B * B + WEIGHTS.D * D + WEIGHTS.delta * delta);
-                parts = { A: A, E: E, B: B, D: D, delta: delta };
-            }
-            return { total: total, parts: parts };
+            const parts = { A: A, E: E, D: D, delta: delta };   // Vắng mặt (B) đã bỏ
+            let sum = 0, w = 0;
+            COMPONENTS.forEach((c) => { const v = parts[c.key]; if (v != null) { sum += c.weight * v; w += c.weight; } });
+            let total = w ? 100 * sum / w : null;
+            let note = '';
+            if (res.end === 3) { total = null; note = 'Phiên bị huỷ (tạm dừng quá lâu) nên không tính SSI.'; }
+            else if ('ssi' in res && res.ssi == null) { total = null; note = 'Phiên ngắn hơn 10 phút nên cube không tính SSI.'; }
+            return { total: total, parts: parts, note: note };
         }
 
         function ssiLabel(v) {
@@ -1354,7 +1380,7 @@
             $('#ssi-total').textContent = total != null ? total.toFixed(1) : '—';
             $('#ssi-label').textContent = total != null
                 ? ssiLabel(total) + ' · chỉ số cá nhân, không phải chuẩn so sánh'
-                : 'Chưa có dữ liệu phiên nào.';
+                : (session.ssiNote || 'Chưa có dữ liệu phiên nào.');
 
             // Biểu đồ thanh (không canvas, không WebGL → nhẹ, co giãn tốt trên mobile)
             const chart = $('#ssiChart');
@@ -1363,7 +1389,7 @@
             table.innerHTML = '';
 
             if (total == null) {
-                chart.innerHTML = '<p class="text-sm text-slate-400">Chưa có dữ liệu để vẽ biểu đồ.</p>';
+                chart.innerHTML = '<p class="text-sm text-slate-400">' + (session.ssiNote ? 'Phiên này không có điểm SSI.' : 'Chưa có dữ liệu để vẽ biểu đồ.') + '</p>';
             } else {
                 const labels = [];
                 COMPONENTS.forEach((c) => {
@@ -1470,23 +1496,23 @@
         function exportCsv() {
             const list = loadSessions();
             if (!list.length) {
-                setConnBanner('Chưa có phiên nào để xuất. Hãy hoàn tất ít nhất một phiên ATM LAB.', 'warn');
+                setConnBanner('Chưa có phiên nào để xuất. Hãy hoàn tất ít nhất một phiên FocusCube.', 'warn');
                 return;
             }
             const header = ['id', 'plannedMin', 'actualMin', 'sessionFace', 'endReason', 'flips', 'lifts',
-                            'absenceEvents', 'avgLux', 'noiseEvents', 'stroopPreMs', 'stroopPostMs', 'stroopPostErrors',
-                            'ssiTotal', 'ssiA', 'ssiE', 'ssiB', 'ssiD', 'ssiDelta', 'ssiCube', 'fwVersion', 'valid'];
+                            'avgLux', 'noiseEvents', 'stroopPreMs', 'stroopPostMs', 'stroopPostErrors',
+                            'ssiTotal', 'ssiA', 'ssiE', 'ssiD', 'ssiDelta', 'ssiCube', 'fwVersion', 'valid'];
             const lines = [header.join(',')];
             list.forEach((s) => {
                 const env = s.env || {}, st = s.stroop || {}, si = s.ssi || {}, p = si.parts || {};
                 lines.push([
                     s.id, s.plannedMin, s.actualMin, s.sessionFace, s.endReason, s.flips, s.lifts,
-                    s.absenceEvents, env.avgLux, env.noiseEvents, st.preMs, st.postMs, st.postErrors,
-                    si.total, p.A, p.E, p.B, p.D, p.delta, s.ssiCube, s.fwVersion, s.valid
+                    env.avgLux, env.noiseEvents, st.preMs, st.postMs, st.postErrors,
+                    si.total, p.A, p.E, p.D, p.delta, s.ssiCube, s.fwVersion, s.valid
                 ].map((v) => (v == null ? '' : String(v))).join(','));
             });
             try {
-                const blob = new Blob(['\uFEFF' + lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+                const blob = new Blob(['﻿' + lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
@@ -1504,90 +1530,185 @@
         /* =========================================================
            10. APP: nhận dữ liệu từ cube
            ========================================================= */
+        // ---- Lịch sử Stroop: cả bài trên web lẫn game trên cube ----
+        const KEY_STROOP = 'focuscube.stroop';
+        const KEY_LAST_END = 'focuscube.lastSessionEnd';   // lúc nhận kết quả phiên mới nhất (ms)
+        const STROOP_KIND = { pre: 'Trước phiên', post: 'Sau phiên', free: 'Tự do', cube: 'Game trên cube' };
+        function loadStroop() {
+            try { const a = JSON.parse(localStorage.getItem(KEY_STROOP) || '[]'); return Array.isArray(a) ? a : []; }
+            catch (e) { return []; }
+        }
+        function saveStroopEntry(entry) {
+            const list = loadStroop(); list.push(entry);
+            try { localStorage.setItem(KEY_STROOP, JSON.stringify(list.slice(-100))); } catch (e) {}
+            renderStroopHistory();
+        }
+        function renderStroopHistory() {
+            const body = $('#stroopRows'); if (!body) return;
+            const list = loadStroop();
+            $('#stroopEmpty').style.display = list.length ? 'none' : 'block';
+            body.innerHTML = '';
+            list.slice().sort((x, y) => x.at - y.at).slice(-10).reverse().forEach((e) => {
+                const tr = document.createElement('tr');
+                tr.className = 'border-t border-slate-100';
+                tr.innerHTML = '<td class="py-2 pr-3 font-mono text-xs">' + new Date(e.at).toLocaleString('vi-VN') + '</td>' +
+                    '<td class="py-2 pr-3">' + (STROOP_KIND[e.kind] || '—') + '</td>' +
+                    '<td class="py-2 pr-3 font-mono">' + (e.rtMs ? (e.rtMs / 1000).toFixed(2) + ' s' : '—') + '</td>' +
+                    '<td class="py-2 font-mono">' + (e.errors != null ? e.errors : '—') + '</td>';
+                body.appendChild(tr);
+            });
+        }
+
+        const MODE_NAMES = { 0: 'Xem kết quả', 1: 'Tắt', 2: 'Pomodoro 25 phút', 3: 'Tập trung sâu 45 phút', 4: 'Stroop', 5: 'Kiểm tra 15 phút' };
+        const PHASE_NAMES = { 1: 'sẵn sàng', 2: 'đếm ngược', 3: 'đang học', 4: 'tạm dừng', 5: 'nghỉ', 6: 'tổng kết' };
+        const CAM_STATES = {
+            0: 'Đang tìm camera', 1: 'Hoạt động', 2: 'Chờ Wi-Fi (vẫn ghi ảnh)', 3: 'Thiếu thẻ SD', 4: 'Lỗi cảm biến ảnh'
+        };
+        const KEY_CAMERA = 'focuscube.camera';
+        function loadCameraReports() {
+            try { const a = JSON.parse(localStorage.getItem(KEY_CAMERA) || '[]'); return Array.isArray(a) ? a : []; }
+            catch (e) { return []; }
+        }
+        function renderCameraReport(r) {
+            if (!r) return;
+            const set = (id, v) => { $(id).textContent = (v == null ? '—' : v); };
+            set('#camCaptured', r.captured); set('#camAnalyzed', r.analyzed); set('#camEpisodes', r.episodes);
+            set('#camUnknown', r.unknown); set('#camPhone', r.phone); set('#camAway', r.away);
+            set('#camFailed', r.failedAi);
+            let text = 'Phiên camera #' + (r.session || '?') + ': AI đã phân tích ' + (r.analyzed || 0) + '/' + (r.captured || 0) +
+                       ' ảnh, ' + (r.episodes || 0) + ' đợt gián đoạn.';
+            if (r.captured > 0 && !r.analyzed) text += ' Chưa phân tích được ảnh nào — kiểm tra Wi-Fi và API key của camera.';
+            else if (r.failedAi > 0) text += ' Có ' + r.failedAi + ' ảnh lỗi khi gọi AI.';
+            if (r.receivedAt) text += ' (nhận lúc ' + new Date(r.receivedAt).toLocaleString('vi-VN') + ')';
+            $('#camSummary').textContent = text;
+        }
+
         const FocusCubeApp = {
             lastState: null,
             onMessage(msg) {
                 switch (msg.t) {
-                    case 'hello':
-                        $('#stFw').textContent = msg.fw || '—';
-                        $('#stCal').textContent = msg.cal ? 'Đã hiệu chỉnh' : 'Chưa hiệu chỉnh';
-                        $('#stLuxK').textContent = (msg.luxK != null ? msg.luxK : '—');
-                        $('#stLink').textContent = (Transport.kind === 'ble' ? 'Bluetooth' : 'USB');
-                        setConnBanner('Đã kết nối ATM LAB (firmware ' + (msg.fw || '?') + '). Xoay mặt Đỏ lên trên để bắt đầu phiên 25 phút.', 'ok');
+                    case 'hello': this.onHello(msg); break;
+                    case 'st': this.lastState = msg; this.renderState(msg); break;
+                    case 'ev': this.renderEvent(msg); break;
+                    case 'res': this.onSessionResult(msg); break;
+                    case 'camera_res': this.onCameraReport(msg); break;
+                    case 'game': {
+                        // Cube lưu 20 game gần nhất và gửi lại khi DUMP → gộp theo id, không nhân đôi.
+                        const gid = msg.id != null ? 'cube:' + msg.id + ':' + (msg.at || 0) : null;
+                        if (gid && loadStroop().some((e) => e.gid === gid)) break;
+                        saveStroopEntry({ at: msg.at ? msg.at * 1000 : Date.now(), kind: 'cube', rtMs: msg.rt || 0, errors: msg.err || 0, correct: msg.correct || 0, source: 'cube', gid: gid });
+                        if (!this.syncing) setConnBanner('Đã lưu game Stroop trên cube: ' + (msg.correct || 0) + ' đúng, ' + (msg.err || 0) + ' sai, phản xạ ' + ((msg.rt || 0) / 1000).toFixed(2) + ' s.', 'ok');
                         break;
-                    case 'st':
-                        this.lastState = msg;
-                        this.renderState(msg);
-                        break;
-                    case 'ev':
-                        this.renderEvent(msg);
-                        break;
-                    case 'res':
-                        this.onSessionResult(msg);
+                    }
+                    case 'imu_recover':
+                        setConnBanner('Cube vừa tự khởi động lại cảm biến nghiêng (' + (msg.why || '?') + '). Nếu lặp lại nhiều, hãy đổi cục sạc/cáp.', 'warn');
                         break;
                     case 'ack':
-                        if (!msg.ok) setConnBanner('Cube báo lỗi cho lệnh "' + (msg.cmd || '?') + '": ' + (msg.err || 'không rõ') + '.', 'warn');
+                        if (msg.cmd === 'DUMP' && msg.ok) {
+                            this.syncing = false;
+                            const n = loadSessions().length;
+                            setConnBanner('Đã đồng bộ lịch sử từ cube (' + n + ' phiên trên web). Lật mặt Đỏ (25 phút), Xanh (45 phút) hoặc Vàng (15 phút) để học.', 'ok');
+                            break;
+                        }
+                        if (!msg.ok) setConnBanner('Cube từ chối lệnh "' + (msg.cmd || '?') + '" (' + (msg.err || 'không đúng lúc') + ').', 'warn');
                         break;
-                    default:
-                        break;
+                    default: break;   // diag, imu_cfg, game: chỉ dùng khi gỡ lỗi
                 }
+            },
+            onHello(msg) {
+                const wasRunning = this.lastState && (this.lastState.ph === 3 || this.lastState.ph === 4);
+                lastHello = msg;
+                $('#stFw').textContent = msg.fw || '—';
+                $('#stCal').textContent = msg.quick ? 'Chế độ demo (lật nhanh)' : (msg.cal ? 'Đã hiệu chỉnh' : 'Chưa hiệu chỉnh');
+                $('#stLink').textContent = 'Wi-Fi';
+                if (wasRunning) {
+                    setConnBanner('Cube vừa khởi động lại — phiên đang chạy bị gián đoạn và sẽ không được lưu.', 'warn');
+                } else {
+                    setConnBanner('Đã kết nối FocusCube (firmware ' + (msg.fw || '?') + '). Lật mặt Đỏ (25 phút), Xanh (45 phút) hoặc Vàng (15 phút) lên trên để bắt đầu.', 'ok');
+                }
+                sendClock();
+                // Lấy lại các phiên cube đã lưu (kể cả phiên chạy lúc web chưa mở) — trùng thì tự gộp.
+                this.syncing = true;
+                setTimeout(() => { if (Transport.write) Transport.write('DUMP').catch(() => {}); }, 400);
+                setTimeout(() => { this.syncing = false; }, 15000);
             },
             renderState(s) {
                 $('#tRemain').textContent = s.rem != null ? fmtClock(s.rem) : '—';
                 $('#tElapsed').textContent = s.el != null ? fmtClock(s.el) : '—';
-                $('#tLux').textContent = s.lux != null ? s.lux + ' lux' : '—';
-                $('#tLed').textContent = s.led != null ? s.led + ' %' : '—';
+                $('#tLux').textContent = (s.lux != null ? s.lux + ' lux' : '—') + ((s.noise && (s.ph === 3 || s.ph === 4)) ? ' · ' + s.noise + ' lần ồn' : '');
                 $('#tFlip').textContent = s.flip != null ? s.flip : '—';
-                $('#tAbsent').textContent = (s.abs != null ? s.abs : '—') + ' / ' + (s.noise != null ? s.noise : '—');
+                $('#tLift').textContent = s.lift != null ? s.lift : '—';
+                if (s.cam != null) {
+                    let camText = CAM_STATES[s.cam] || '—';
+                    if ((s.ph === 3 || s.ph === 4) && s.camCap) camText += ' · ' + s.camCap + ' ảnh';
+                    $('#tCam').textContent = camText;
+                    $('#stCam').textContent = CAM_STATES[s.cam] || '—';
+                    $('#stCam').className = 'font-bold mt-1 ' + (s.cam === 1 ? 'text-emerald-700' : s.cam === 2 ? 'text-amber-700' : s.cam >= 3 ? 'text-rose-700' : 'text-slate-500');
+                }
                 applyFace(s.face);
-                if (s.ph === 3 || s.ph === 4) {
-                    // Gửi RT Stroop trước phiên nếu có (spec 10.2)
-                    if (stroopPreRt && Transport.write) {
-                        Transport.write('STROOP_PRE ' + stroopPreRt).catch(() => {});
-                        stroopPreRt = 0;
-                    }
+                if (FACES[s.face] && PHASE_NAMES[s.ph]) $('#faceLabel').textContent += ' · ' + PHASE_NAMES[s.ph];
+                if (s.calibrating) $('#faceLabel').textContent = 'Cube đang hiệu chỉnh cảm biến (bước ' + (s.step || '?') + '/6).';
+                // Gửi RT Stroop trước phiên (cube chỉ nhận ở pha sẵn sàng / đếm ngược / đang học)
+                if (stroopPreRt && Transport.write && (s.ph === 1 || s.ph === 2 || s.ph === 3)) {
+                    Transport.write('STROOP_PRE ' + stroopPreRt).catch(() => {});
+                    stroopPreRt = 0;
                 }
             },
             renderEvent(e) {
-                if (e.c === 'START') {
-                    setConnBanner('Phiên học đã bắt đầu. Cube đang đo gián đoạn — cứ tập trung nhé!', 'ok');
-                } else if (e.c === 'FLIP') {
-                    setConnBanner('Phát hiện thay đổi mặt (mặt ' + (FACES[e.p] ? FACES[e.p].name : e.p) + ').', 'warn');
-                } else if (e.c === 'SESSION_END') {
-                    setConnBanner('Phiên học kết thúc — đang phân tích kết quả SSI.', 'ok');
-                }
+                if (e.c === 'ARMED') setConnBanner('Đếm ngược 3 giây — giữ yên mặt phiên học.', 'ok');
+                else if (e.c === 'START') setConnBanner('Phiên học đã bắt đầu. Cube và camera đang ghi nhận — cứ tập trung nhé!', 'ok');
+                else if (e.c === 'PAUSE') setConnBanner('Phiên đang tạm dừng.', 'warn');
+                else if (e.c === 'RESUME') setConnBanner('Tiếp tục phiên học.', 'ok');
+                else if (e.c === 'FLIP') setConnBanner('Phát hiện đổi mặt (sang mặt ' + (FACES[e.p] ? FACES[e.p].name : e.p) + ').', 'warn');
+                else if (e.c === 'SESSION_END') setConnBanner('Phiên học kết thúc — đang tính SSI. Báo cáo camera sẽ đến sau khi AI phân tích xong.', 'ok');
+                else if (e.c === 'MODE' && MODE_NAMES[e.p]) setConnBanner('Cube chuyển sang: ' + MODE_NAMES[e.p] + '.', 'ok');
             },
             onSessionResult(res) {
                 const ssi = computeSSI(res);
                 const list = loadSessions();
-                const id = res.id ? new Date(res.id * 1000).toISOString() : new Date().toISOString();
+                const ts = (res.id && res.id > 1600000000) ? res.id * 1000 : Date.now();   // id < 2020 = cube chưa có giờ
+                const key = (res.id || 0) + ':' + (res.seq || 0);
                 const session = {
-                    id: id,
+                    key: key,
+                    id: new Date(ts).toISOString(),
                     plannedMin: res.pm || 25,
                     actualMin: ((res.tv || 0) / 60000),
                     sessionFace: res.sf != null ? res.sf : null,
                     endReason: ({ 0: 'completed', 1: 'early_end', 2: 'abandoned', 3: 'aborted' })[res.end] || 'early_end',
                     flips: res.flip || 0,
                     lifts: res.lift || 0,
-                    absenceEvents: res.abs || 0,
                     env: { avgLux: res.luxAvg, luxGoodRatio: res.Elight, noiseEvents: res.noise || 0 },
                     stroop: { preMs: res.pre || 0, postMs: res.post || 0, postErrors: res.err || 0 },
                     ssi: { total: ssi.total, parts: ssi.parts },
+                    ssiNote: ssi.note,
                     ssiCube: res.ssi != null ? res.ssi : null,
-                    fwVersion: '—',
-                    valid: ssi.parts.A >= 0.5
+                    fwVersion: lastHello && lastHello.fw ? lastHello.fw : '—',
+                    valid: ssi.total != null && ssi.parts.A >= 0.5
                 };
-                session.weakText = buildWeakText(session);
-                list.push(session);
+                session.weakText = ssi.total != null ? buildWeakText(session) : (ssi.note || '—');
+                // Cube gửi lại cùng phiên khi có Stroop sau phiên hoặc lệnh DUMP: cập nhật, không nhân đôi
+                const idx = list.findIndex((x) => x.key === key);
+                const isNew = idx < 0;
+                if (idx >= 0) list[idx] = session; else list.push(session);
+                if (isNew && new Date(ts).toDateString() === new Date().toDateString()) updateStreak();
+                if (isNew && !this.syncing) { try { localStorage.setItem(KEY_LAST_END, String(Date.now())); } catch (e) {} }
                 saveSessions(list);
-                updateStreak();
-                renderSsi(session);
+                if (!this.syncing || isNew) renderSsi(session);
                 renderHistory(loadSessions());
                 renderStreak();
-
-                if (session.ssiCube != null && Math.abs(session.ssiCube - ssi.total) > 0.5) {
+                if (session.ssiCube != null && ssi.total != null && Math.abs(session.ssiCube - ssi.total) > 0.5) {
                     console.warn('[FocusCube] SSI web ≠ SSI cube:', ssi.total, session.ssiCube);
                 }
+            },
+            onCameraReport(r) {
+                const list = loadCameraReports();
+                const key = (r.boot || 0) + ':' + (r.session || 0);
+                const item = Object.assign({}, r, { key: key, receivedAt: Date.now() });
+                const idx = list.findIndex((x) => x.key === key);
+                if (idx >= 0) list[idx] = item; else list.push(item);
+                try { localStorage.setItem(KEY_CAMERA, JSON.stringify(list.slice(-50))); } catch (e) { /* ignore */ }
+                renderCameraReport(item);
+                setConnBanner('Đã nhận báo cáo camera: ' + (r.episodes || 0) + ' đợt gián đoạn trong ' + (r.analyzed || 0) + ' ảnh đã phân tích.', 'ok');
             },
             onStroopResult(rtMs, err) {
                 stroopPostRt = rtMs; stroopPostErr = err;
@@ -1602,7 +1723,6 @@
             const notes = [];
             const max = 100 * WEIGHTS.A;
             if (p.A != null) notes.push({ loss: max - p.A * WEIGHTS.A * 100, text: 'giữ cube không đúng mặt trong ' + (session.actualMin || 0).toFixed(0) + ' phút' });
-            if (p.B != null) notes.push({ loss: WEIGHTS.B * 100 * (1 - p.B), text: 'rời bàn ' + (session.absenceEvents || 0) + ' lần' });
             if (p.D != null) notes.push({ loss: WEIGHTS.D * 100 * (1 - p.D), text: 'đổi mặt ' + (session.flips || 0) + ' lần' });
             if (p.E != null) notes.push({ loss: WEIGHTS.E * 100 * (1 - p.E), text: 'điều kiện ánh sáng / tiếng ồn trong phòng' });
             if (!notes.length) return '—';
@@ -1634,10 +1754,10 @@
                 if (!t) return;
                 try {
                     const o = JSON.parse(t);
-                    if (o && o.t === 'res') { FocusCubeApp.onMessage(o); count++; }
+                    if (o && (o.t === 'res' || o.t === 'camera_res')) { FocusCubeApp.onMessage(o); count++; }
                 } catch (e) { /* bỏ qua dòng lỗi */ }
             });
-            if (!count) setConnBanner('Không tìm thấy dòng nào dạng {"t":"res",…}.', 'error');
+            if (!count) setConnBanner('Không tìm thấy dòng nào dạng {"t":"res",…} hoặc {"t":"camera_res",…}.', 'error');
             else setConnBanner('Đã nhập ' + count + ' phiên từ dữ liệu thủ công.', 'ok');
         });
 
@@ -1671,6 +1791,9 @@
                 const last = list[list.length - 1];
                 if (last.ssi) renderSsi(last);
             }
+            renderStroopHistory();
+            const cams = loadCameraReports();
+            if (cams.length) renderCameraReport(cams[cams.length - 1]);
             refreshIcons();
         })();
 
@@ -1678,3 +1801,4 @@
     </script>
 </body>
 </html>
+
