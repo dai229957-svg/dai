@@ -3,8 +3,8 @@
 <head>
     <meta charset="utf-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
-    <title>FocusCube — Đo lường & Cải thiện Attention Span (U-Invent 9, VNUK)</title>
-    <meta name="description" content="FocusCube — khối lập phương 100 mm đo mức độ gián đoạn trong phiên học. Website đo phản xạ Stroop, hiển thị Chỉ số Ổn định Phiên học (SSI) và lịch sử tiến bộ."/>
+    <title>AML — Attention Metric Lab · Đo lường & Cải thiện Attention Span (U-Invent 9, VNUK)</title>
+    <meta name="description" content="Attention Metric Lab (AML) — khối lập phương 100 mm in 3D bằng nhựa tái chế, đo mức độ gián đoạn trong phiên học. Website đo phản xạ Stroop, hiển thị Chỉ số Ổn định Phiên học (SSI) và lịch sử tiến bộ."/>
     <link href="result_image-removebg-preview.png" rel="icon" type="image/png"/>
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -126,7 +126,7 @@
 
         input[type="email"]:focus { border-color: #6366F1 !important; box-shadow: 0 0 0 3px rgba(99,102,241,.18); }
 
-        /* ===== FOCUSCUBE — khối 3D CSS (không dùng WebGL để nhẹ máy) ===== */
+        /* ===== AML — khối 3D CSS (không dùng WebGL để nhẹ máy) ===== */
         .cube-stage {
             width: 190px; height: 190px; margin: 0 auto;
             perspective: 900px; perspective-origin: 50% 45%;
@@ -186,12 +186,13 @@
                 <span class="bg-indigo-50 p-1.5 rounded-lg group-hover:bg-indigo-100 transition duration-300 border border-indigo-100">
                     <i data-lucide="box" class="w-7 h-7 text-indigo-600" aria-hidden="true"></i>
                 </span>
-                <span class="text-xl font-extrabold tracking-tight header-brand">FOCUSCUBE</span>
+                <span class="text-xl font-extrabold tracking-tight header-brand">AML</span>
+                <span class="hidden sm:inline text-sm font-bold text-slate-500">Attention Metric Lab</span>
             </a>
             <div class="hidden lg:flex items-center gap-1">
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#home">Tổng quan</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#knowledge">Kiến thức</a>
-                <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#focuscube">FocusCube</a>
+                <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#focuscube">Thiết bị AML</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#stroop-test">Đo lường</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#results">Kết quả</a>
                 <a class="nav-item px-3 py-2 text-sm font-bold rounded-lg smooth-link" href="#audio-station">Âm nền</a>
@@ -206,7 +207,7 @@
         <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-indigo-100 p-4 space-y-2 shadow-xl absolute w-full z-50">
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#home">Trang chủ</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#knowledge">Kiến thức</a>
-            <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#focuscube">Kết nối FocusCube</a>
+            <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#focuscube">Kết nối AML</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#stroop-test">Đo lường</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#results">Kết quả &amp; SSI</a>
             <a class="block px-4 py-3 font-bold text-slate-600 hover:bg-indigo-50 hover:text-indigo-700 rounded-lg smooth-link transition" href="#audio-station">Âm nền hỗ trợ</a>
@@ -225,23 +226,23 @@
                         <span class="w-2 h-2 bg-amber-300 rounded-full status-dot" aria-hidden="true"></span> U-Invent 9 · Cuộc thi Sáng tạo KHCN dành cho học sinh THPT toàn quốc lần thứ 9 (VNUK)
                     </span>
                     <h1 class="reveal text-4xl md:text-6xl font-extrabold mb-6 leading-tight" style="transition-delay: 70ms;">
-                        FocusCube — <br/> <span class="text-amber-300 marker-highlight">đo</span> sự tập trung, không phán xét
+                        Attention Metric Lab — <br/> <span class="text-amber-300 marker-highlight">đo</span> sự tập trung, không phán xét
                     </h1>
                     <p class="reveal text-lg md:text-2xl text-indigo-100 mb-10 max-w-3xl mx-auto font-medium leading-relaxed" style="transition-delay: 140ms;">
-                        Một khối lập phương 100 mm đặt trên bàn học. Mỗi lần bạn xoay mặt đỏ lên trên,
+                        Một khối lập phương 100 mm in 3D bằng nhựa tái chế, đặt trên bàn học. Mỗi lần bạn xoay mặt đỏ lên trên,
                         bắt đầu một phiên 25 phút — và mọi lần gián đoạn đều được ghi lại thành dữ liệu nhìn thấy được.
                         Song hành với đó là website đo phản xạ và rèn tập trung.
                     </p>
                     <div class="reveal flex flex-col sm:flex-row justify-center gap-4" style="transition-delay: 210ms;">
                         <a href="#focuscube" class="btn-jelly bg-amber-400 text-amber-950 px-10 py-4 rounded-xl font-bold text-lg shadow-xl shadow-amber-900/20 hover:bg-amber-300 flex items-center justify-center gap-2 smooth-link">
-                            <i data-lucide="bluetooth" class="w-5 h-5" aria-hidden="true"></i> KẾT NỐI FOCUSCUBE
+                            <i data-lucide="wifi" class="w-5 h-5" aria-hidden="true"></i> KẾT NỐI AML
                         </a>
                         <a href="#stroop-test" class="btn-jelly bg-white/10 backdrop-blur-md text-white border border-white/25 px-10 py-4 rounded-xl font-bold text-lg shadow-xl hover:bg-white/20 hover:border-white/40 flex items-center justify-center gap-2 smooth-link">
                             <i data-lucide="zap" class="w-5 h-5" aria-hidden="true"></i> ĐO PHẢN XẠ (STROOP)
                         </a>
                     </div>
                     <div class="reveal mt-12 grid grid-cols-3 gap-3 max-w-2xl mx-auto" style="transition-delay: 280ms;">
-                        <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">100 mm</div><div class="text-xs text-indigo-100 mt-1">Khối gỗ + mica khói</div></div>
+                        <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">100 mm</div><div class="text-xs text-indigo-100 mt-1">Nhựa in 3D tái chế</div></div>
                         <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">4 phép đo</div><div class="text-xs text-indigo-100 mt-1">IMU · Lux · Mic · Stroop</div></div>
                         <div class="bg-white/10 border border-white/20 rounded-2xl py-4 backdrop-blur-sm"><div class="text-2xl md:text-3xl font-extrabold">SSI 0–100</div><div class="text-xs text-indigo-100 mt-1">Chỉ số Ổn định phiên học</div></div>
                     </div>
@@ -329,12 +330,12 @@
             </div>
         </section>
 
-        <!-- ============ FOCUSCUBE — KẾT NỐI THIẾT BỊ ============ -->
+        <!-- ============ AML — KẾT NỐI THIẾT BỊ ============ -->
         <section class="section-padding" id="focuscube">
             <div class="text-center mb-12 reveal">
                 <span class="eyebrow block mb-3">02 · Thiết bị</span>
                 <h2 class="text-4xl font-extrabold text-indigo-950 mb-4 inline-flex items-center gap-3">
-                    <i data-lucide="box" class="text-indigo-600" aria-hidden="true"></i> Kết nối FocusCube
+                    <i data-lucide="box" class="text-indigo-600" aria-hidden="true"></i> Kết nối AML
                 </h2>
                 <p class="text-slate-500 max-w-2xl mx-auto text-lg">
                     Cube gửi dữ liệu qua <b>Wi-Fi</b> nhờ camera: máy tính hoặc điện thoại chỉ cần vào cùng Wi-Fi <b>"migel"</b> rồi mở <b>http://focuscube.local</b> (hoặc địa chỉ hiện trên màn hình cube). Cube tự quyết định chế độ — website chỉ phản chiếu dữ liệu.
@@ -410,11 +411,11 @@
                     <!-- Bảng chế độ -->
                     <div class="bg-white rounded-3xl border border-indigo-100 shadow-sm p-6 md:p-8 reveal">
                         <h3 class="text-xl font-bold text-indigo-950 mb-4 flex items-center gap-2">
-                            <i data-lucide="layout-grid" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Sáu mặt của FocusCube
+                            <i data-lucide="layout-grid" class="w-5 h-5 text-indigo-600" aria-hidden="true"></i> Sáu mặt của khối AML
                         </h3>
                         <div class="overflow-x-auto">
                             <table class="w-full text-sm border-collapse min-w-[520px]">
-                                <caption class="sr-only">Bảng tra cứu 6 mặt FocusCube và chế độ tương ứng</caption>
+                                <caption class="sr-only">Bảng tra cứu 6 mặt khối AML và chế độ tương ứng</caption>
                                 <thead>
                                     <tr class="text-left text-slate-500 text-xs uppercase tracking-wider">
                                         <th scope="col" class="py-2 pr-4">Mặt</th>
@@ -435,7 +436,7 @@
                         <h3 class="text-lg font-bold mb-1">Trạng thái cube</h3>
                         <p id="faceLabel" class="text-indigo-200 text-sm mb-5" aria-live="polite">Chưa nhận dữ liệu từ thiết bị.</p>
 
-                        <div class="cube-stage" id="cubeStage" role="img" aria-label="Mô phỏng khối FocusCube, mặt đang hướng lên chưa xác định">
+                        <div class="cube-stage" id="cubeStage" role="img" aria-label="Mô phỏng khối AML, mặt đang hướng lên chưa xác định">
                             <div class="cube-scene" id="cubeScene">
                                 <div class="cube-face fc-screen"><i data-lucide="monitor" class="w-6 h-6" aria-hidden="true"></i><span>Màn hình</span><span class="fc-face-tag">Xem kết quả</span></div>
                                 <div class="cube-face fc-black"><i data-lucide="moon" class="w-6 h-6" aria-hidden="true"></i><span>Đen</span><span class="fc-face-tag">Tắt</span></div>
@@ -622,7 +623,7 @@
                                     <tbody id="historyRows" class="text-slate-600"></tbody>
                                 </table>
                             </div>
-                            <p id="historyEmpty" class="text-sm text-slate-400 mt-3">Chưa có lịch sử. Hoàn tất một phiên FocusCube để dữ liệu xuất hiện ở đây.</p>
+                            <p id="historyEmpty" class="text-sm text-slate-400 mt-3">Chưa có lịch sử. Hoàn tất một phiên AML để dữ liệu xuất hiện ở đây.</p>
                         </div>
                     </div>
                 </div>
@@ -690,7 +691,7 @@
                     </div>
                     <div>
                         <span class="eyebrow block mb-3" style="color:#7C3AED;">Lưu ý phương pháp</span>
-                        <h2 class="text-3xl font-extrabold text-indigo-950 mb-6 flex items-center gap-3"><i data-lucide="quote" class="w-6 h-6 text-violet-600" aria-hidden="true"></i> Điều FocusCube không nói</h2>
+                        <h2 class="text-3xl font-extrabold text-indigo-950 mb-6 flex items-center gap-3"><i data-lucide="quote" class="w-6 h-6 text-violet-600" aria-hidden="true"></i> Điều AML không nói</h2>
                         <div class="bg-gradient-to-br from-indigo-600 to-violet-600 p-8 rounded-[2rem] text-white shadow-xl shadow-indigo-200 relative overflow-hidden">
                             <i data-lucide="quote" class="absolute top-6 right-6 text-white/15 w-16 h-16" aria-hidden="true"></i>
                             <ul class="mb-6 relative z-10 pt-2 leading-relaxed text-lg text-indigo-50 space-y-3 list-disc pl-5">
@@ -728,7 +729,8 @@
                     <div>
                         <div class="flex items-center gap-2 mb-6">
                             <i data-lucide="box" class="w-8 h-8 text-indigo-600" aria-hidden="true"></i>
-                            <span class="font-bold text-2xl text-indigo-950 tracking-tight">FOCUSCUBE</span>
+                            <span class="font-bold text-2xl text-indigo-950 tracking-tight">AML</span>
+                            <span class="text-sm font-bold text-slate-500">Attention Metric Lab</span>
                         </div>
                         <p class="text-slate-500 mb-6 max-w-sm">
                             U-Invent 9 · Cuộc thi Sáng tạo KHCN dành cho học sinh THPT toàn quốc lần thứ 9 (VNUK).<br>
@@ -748,7 +750,7 @@
                         <p id="newsletterMsg" class="text-sm mt-3" role="status" aria-live="polite"></p>
                     </div>
                 </div>
-                <div class="mt-8 text-center text-xs text-slate-400">© 2026 FocusCube · Attention Metrics Lab. All rights reserved.</div>
+                <div class="mt-8 text-center text-xs text-slate-400">© 2026 AML · Attention Metric Lab. All rights reserved.</div>
             </div>
         </footer>
     </main>
@@ -764,7 +766,7 @@
         const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
         function safe(fn, fallback) {
-            try { return fn(); } catch (e) { console.warn('[FocusCube]', e); return fallback; }
+            try { return fn(); } catch (e) { console.warn('[AML]', e); return fallback; }
         }
 
         // Batching icon rendering: chỉ quét 1 lần / frame thay vì gọi createIcons liên tục.
@@ -1064,7 +1066,7 @@
                 let advice = '';
                 if (q_score <= 8) advice = 'Bạn kiểm soát khá tốt! Hãy duy trì nhé. 👍';
                 else if (q_score <= 14) advice = 'Cảnh báo nhẹ! Bạn nên bớt dùng điện thoại lại. ⚠️';
-                else advice = 'Có dấu hiệu gián đoạn nhiều — thử dùng FocusCube để đo và theo dõi nhé. 🚨';
+                else advice = 'Có dấu hiệu gián đoạn nhiều — thử dùng AML để đo và theo dõi nhé. 🚨';
                 $('#q-msg').innerText = advice;
                 return;
             }
@@ -1089,7 +1091,7 @@
         }
 
         /* =========================================================
-           6. FOCUSCUBE — kết nối: Wi-Fi qua camera
+           6. AML — kết nối: Wi-Fi qua camera
            ========================================================= */
         const connBanner = $('#conn-banner');
         function setConnBanner(msg, kind) {
@@ -1128,12 +1130,12 @@
             if (!f) {
                 cubeScene.style.transform = 'rotateX(-18deg) rotateY(-28deg)';
                 $('#faceLabel').textContent = 'Cube đang được cầm / nằm nghiêng — mặt hướng lên chưa xác định.';
-                $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối FocusCube, mặt đang hướng lên chưa xác định');
+                $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối AML, mặt đang hướng lên chưa xác định');
                 return;
             }
             cubeScene.style.transform = f.rot;
             $('#faceLabel').textContent = 'Mặt hướng lên: ' + f.name + ' · Chế độ ' + f.mode;
-            $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối FocusCube. Mặt đang hướng lên: ' + f.name + ', chế độ ' + f.mode);
+            $('#cubeStage').setAttribute('aria-label', 'Mô phỏng khối AML. Mặt đang hướng lên: ' + f.name + ', chế độ ' + f.mode);
         }
         applyFace(-1);
 
@@ -1146,10 +1148,10 @@
             if (!raw || raw[0] !== '{') return;   // bỏ qua dòng '#' và dòng hỏng
             let msg;
             try { msg = JSON.parse(raw); }
-            catch (e) { console.warn('[FocusCube] JSON lỗi:', raw); return; }
+            catch (e) { console.warn('[AML] JSON lỗi:', raw); return; }
             if (!msg || typeof msg !== 'object') return;
             try { FocusCubeApp.onMessage(msg); }
-            catch (e) { console.error('[FocusCube] lỗi xử lý message:', e); }
+            catch (e) { console.error('[AML] lỗi xử lý message:', e); }
         }
 
         const KEY_CAM_ADDR = 'focuscube.cameraUrl';
@@ -1201,7 +1203,7 @@
                 if (!r.ok) throw new Error('HTTP ' + r.status);
                 const lines = (await r.text()).split('\n');
                 const m = (lines.shift() || '').match(/^#next (\d+) boot (\d+) cube (\d)/);
-                if (!m) throw new Error('Địa chỉ này không phải camera FocusCube');
+                if (!m) throw new Error('Địa chỉ này không phải camera AML');
                 wifiBoot = m[2];
                 wifiSince = parseInt(m[1], 10);
                 lines.forEach(handleLine);
@@ -1337,7 +1339,7 @@
                 const arr = raw ? JSON.parse(raw) : [];
                 return Array.isArray(arr) ? arr : [];
             } catch (e) {
-                console.warn('[FocusCube] không đọc được LocalStorage:', e);
+                console.warn('[AML] không đọc được LocalStorage:', e);
                 return [];
             }
         }
@@ -1496,7 +1498,7 @@
         function exportCsv() {
             const list = loadSessions();
             if (!list.length) {
-                setConnBanner('Chưa có phiên nào để xuất. Hãy hoàn tất ít nhất một phiên FocusCube.', 'warn');
+                setConnBanner('Chưa có phiên nào để xuất. Hãy hoàn tất ít nhất một phiên AML.', 'warn');
                 return;
             }
             const header = ['id', 'plannedMin', 'actualMin', 'sessionFace', 'endReason', 'flips', 'lifts',
@@ -1516,7 +1518,7 @@
                 const url = URL.createObjectURL(blob);
                 const a = document.createElement('a');
                 a.href = url;
-                a.download = 'focuscube_sessions.csv';
+                a.download = 'aml_sessions.csv';
                 document.body.appendChild(a);
                 a.click();
                 document.body.removeChild(a);
@@ -1624,7 +1626,7 @@
                 if (wasRunning) {
                     setConnBanner('Cube vừa khởi động lại — phiên đang chạy bị gián đoạn và sẽ không được lưu.', 'warn');
                 } else {
-                    setConnBanner('Đã kết nối FocusCube (firmware ' + (msg.fw || '?') + '). Lật mặt Đỏ (25 phút), Xanh (45 phút) hoặc Vàng (15 phút) lên trên để bắt đầu.', 'ok');
+                    setConnBanner('Đã kết nối AML (firmware ' + (msg.fw || '?') + '). Lật mặt Đỏ (25 phút), Xanh (45 phút) hoặc Vàng (15 phút) lên trên để bắt đầu.', 'ok');
                 }
                 sendClock();
                 // Lấy lại các phiên cube đã lưu (kể cả phiên chạy lúc web chưa mở) — trùng thì tự gộp.
@@ -1697,7 +1699,7 @@
                 renderHistory(loadSessions());
                 renderStreak();
                 if (session.ssiCube != null && ssi.total != null && Math.abs(session.ssiCube - ssi.total) > 0.5) {
-                    console.warn('[FocusCube] SSI web ≠ SSI cube:', ssi.total, session.ssiCube);
+                    console.warn('[AML] SSI web ≠ SSI cube:', ssi.total, session.ssiCube);
                 }
             },
             onCameraReport(r) {
